@@ -31,7 +31,7 @@ At the end of this lesson, learners should be able to:
 
 ### Recordings
 
-N/A.
+- [Recording from RSC8, October 2026](https://youtu.be/LMM2-yGQ3aU?si=R7sgPbbrhljV161v)
 
 ### Acknowledgements
 
